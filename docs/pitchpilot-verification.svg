@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1600" viewBox="0 0 1600 1600" role="img" aria-labelledby="title desc">
+  <title id="title">PitchPilot verified demo</title>
+  <desc id="desc">A verification image showing PitchPilot asking one missing question, producing timed pitch materials, and passing six automated tests.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#08111f"/>
+      <stop offset="1" stop-color="#13233d"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#67e8f9"/>
+      <stop offset="1" stop-color="#a78bfa"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="16" stdDeviation="18" flood-color="#000" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <circle cx="1440" cy="80" r="260" fill="#7c3aed" opacity="0.10"/>
+  <circle cx="120" cy="1500" r="360" fill="#0891b2" opacity="0.10"/>
+
+  <text x="90" y="100" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="52" font-weight="750">PitchPilot</text>
+  <text x="90" y="148" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="25">VERIFIED DEMO · CODEX SKILL · 2026-07-22</text>
+  <rect x="90" y="175" width="1420" height="5" rx="2.5" fill="url(#accent)"/>
+
+  <g filter="url(#shadow)">
+    <rect x="90" y="225" width="1420" height="500" rx="26" fill="#0f172a" stroke="#334155" stroke-width="2"/>
+    <circle cx="130" cy="263" r="7" fill="#fb7185"/>
+    <circle cx="154" cy="263" r="7" fill="#fbbf24"/>
+    <circle cx="178" cy="263" r="7" fill="#4ade80"/>
+    <text x="215" y="271" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="19">Live Codex behavior</text>
+
+    <text x="130" y="330" fill="#67e8f9" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="21" font-weight="700">USER</text>
+    <text x="130" y="368" fill="#e2e8f0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="21">Create a 60-second Korean pitch.</text>
+    <text x="130" y="414" fill="#a78bfa" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="21" font-weight="700">PITCHPILOT</text>
+    <text x="130" y="452" fill="#e2e8f0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="21">What is the project and the problem?</text>
+    <text x="130" y="510" fill="#4ade80" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="21" font-weight="700">✓ ONE QUESTION AT A TIME</text>
+    <text x="130" y="552" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="20">After receiving verified facts:</text>
+    <text x="130" y="590" fill="#e2e8f0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="20">30s · 60s · 3min pitches + judge Q&amp;A</text>
+    <text x="130" y="624" fill="#e2e8f0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="20">No invented statistics or features</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="90" y="765" width="1420" height="500" rx="26" fill="#0f172a" stroke="#334155" stroke-width="2"/>
+    <circle cx="130" cy="803" r="7" fill="#fb7185"/>
+    <circle cx="154" cy="803" r="7" fill="#fbbf24"/>
+    <circle cx="178" cy="803" r="7" fill="#4ade80"/>
+    <text x="215" y="811" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="19">Repository verification</text>
+
+    <text x="130" y="870" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="19">$ python3 scripts/validate_skill.py .</text>
+    <text x="130" y="914" fill="#4ade80" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="22" font-weight="700">PitchPilot validation passed.</text>
+    <text x="130" y="972" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="19">$ python3 -m unittest discover ...</text>
+    <text x="130" y="1020" fill="#e2e8f0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="20">Required files ............ ok</text>
+    <text x="130" y="1056" fill="#e2e8f0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="20">Markdown references ...... ok</text>
+    <text x="130" y="1092" fill="#e2e8f0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="20">Placeholder + secret scan  ok</text>
+    <text x="130" y="1150" fill="#4ade80" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="24" font-weight="750">6 TESTS · 6 PASSED</text>
+  </g>
+
+  <rect x="90" y="1305" width="1420" height="170" rx="24" fill="#ffffff" opacity="0.055" stroke="#475569" stroke-width="2"/>
+  <text x="130" y="1360" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="25" font-weight="700">What this proves</text>
+  <text x="130" y="1405" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="22">The repository structure is valid, safety checks pass, and the guided pitch workflow</text>
+  <text x="130" y="1440" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="22">was exercised in Codex using supplied project facts.</text>
+  <text x="90" y="1545" fill="#64748b" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18">PitchPilot is a reusable Codex skill, not a standalone graphical application.</text>
+</svg>

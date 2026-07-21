@@ -2,6 +2,12 @@
 
 PitchPilot is a reusable Codex skill that helps students turn rough project facts into clear, timed, and natural presentation materials without inventing evidence.
 
+## Verified demo
+
+![PitchPilot verified demo](docs/pitchpilot-verification.svg)
+
+This image summarizes a live Codex run and the repository's automated checks. PitchPilot is a reusable Codex skill rather than a standalone graphical application.
+
 ## Why it exists
 
 Students often know their project well but struggle to decide what to say first, fit the explanation into a time limit, answer judges directly, or remove language that sounds artificial. PitchPilot provides one repeatable workflow for these tasks.
